@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef2f5; /* Soft cool gray background */
+  margin: 20px;
+}
+
+h2 {
+  text-align: center;
+  color: #1e293b;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #ffffff;
+  border-top: 4px solid #0d9488; /* Teal top accent border */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  width: 220px;
+  text-align: center;
+  padding: 20px 16px;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0 auto 12px;
+}
+
+/* Custom Avatar Colors */
+.av1 { background-color: #0d9488; } /* Teal */
+.av2 { background-color: #e11d48; } /* Rose Pink */
+.av3 { background-color: #4f46e5; } /* Indigo */
+
+h3 {
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+p {
+  font-size: 14px;
+  color: #475569;
+  margin: 4px 0;
+}
