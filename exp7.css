@@ -1,0 +1,43 @@
+header {
+  display: block;
+  background-color: lightgray;
+  padding: 10px;
+  text-align: center;
+}
+
+header span {
+  display: inline;
+  color: red;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  padding: 5px;
+}
+
+.menu1 li {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.menu1 a {
+  background-color: lightblue;
+}
+
+.menu2 li {
+  float: left;
+  margin-right: 10px;
+}
+
+.menu2 a {
+  background-color: lightgreen;
+}
+
+.clear {
+  clear: both;
+}
